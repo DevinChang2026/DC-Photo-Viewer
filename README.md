@@ -1,5 +1,5 @@
 # DC-Photo-Viewer (多功能照片查看器)
-
+*AI制作*
 一个基于 Python + Tkinter 开发的 Windows 桌面图片查看器。界面简洁，功能丰富，支持深色模式。
 
 ## ✨ 功能特点
